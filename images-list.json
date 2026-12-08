@@ -884,12 +884,39 @@
       "created": "2024-12-30T13:11:26.448Z"
     },
     {
+      "filename": "九爐_眼鏡オフ.webp",
+      "name": "九爐_眼鏡オフ",
+      "path": "images/九爐_眼鏡オフ.webp",
+      "extension": "webp",
+      "size": 212942,
+      "modified": "2026-12-08T07:50:33.247Z",
+      "created": "2026-12-08T07:50:31.034Z"
+    },
+    {
+      "filename": "九爐_幼少期_安らか.webp",
+      "name": "九爐_幼少期_安らか",
+      "path": "images/九爐_幼少期_安らか.webp",
+      "extension": "webp",
+      "size": 265694,
+      "modified": "2026-12-08T10:55:16.629Z",
+      "created": "2026-12-08T10:55:15.188Z"
+    },
+    {
+      "filename": "九爐_幼少期.webp",
+      "name": "九爐_幼少期",
+      "path": "images/九爐_幼少期.webp",
+      "extension": "webp",
+      "size": 264930,
+      "modified": "2026-12-08T10:54:53.184Z",
+      "created": "2026-12-08T10:38:10.616Z"
+    },
+    {
       "filename": "九爐.webp",
       "name": "九爐",
       "path": "images/九爐.webp",
       "extension": "webp",
-      "size": 214880,
-      "modified": "2026-12-01T17:07:53.966Z",
+      "size": 216458,
+      "modified": "2026-12-07T07:47:16.141Z",
       "created": "2026-11-14T14:55:47.638Z"
     },
     {
@@ -2729,7 +2756,7 @@
       "created": "2026-09-02T13:59:01.327Z"
     }
   ],
-  "count": 303,
-  "lastUpdated": "2026-12-07T07:22:54.293Z",
+  "count": 306,
+  "lastUpdated": "2026-12-08T12:22:20.716Z",
   "generatedBy": "generate-image-list.js"
 }
